@@ -8,13 +8,13 @@ I'm a software developer from Chandigarh, India. At **uEngage**, a restaurant or
 
 ### Tech stack
 
-| Area | Tools | What I've used them for |
+| Area | Tools | Key skills |
 | --- | --- | --- |
-| **Frontend** | <img src="./assets/tech/react.svg" alt="React" height="34"> <img src="./assets/tech/nextjs.svg" alt="Next.js" height="34"><br><img src="./assets/tech/typescript.svg" alt="TypeScript" height="34"> <img src="./assets/tech/javascript.svg" alt="JavaScript" height="34"><br><img src="./assets/tech/html.svg" alt="HTML5" height="34"> <img src="./assets/tech/css.svg" alt="CSS3" height="34"> | Dashboards, checkout, kiosk ordering and embeddable widgets |
-| **UI and data** | <img src="./assets/tech/tailwind.svg" alt="Tailwind CSS" height="34"> <img src="./assets/tech/shadcn.svg" alt="shadcn/ui" height="34"><br><img src="./assets/tech/tanstack.svg" alt="TanStack Query" height="34"><br><img src="./assets/tech/hookform.svg" alt="React Hook Form" height="34"> | Design systems, cached data fetching and validated forms |
-| **Backend** | <img src="./assets/tech/nodejs.svg" alt="Node.js" height="34"> <img src="./assets/tech/express.svg" alt="Express" height="34"><br><img src="./assets/tech/zod.svg" alt="Zod" height="34"> <img src="./assets/tech/jwt.svg" alt="JWT" height="34"> | REST APIs, authentication and role-based access control |
-| **Databases** | <img src="./assets/tech/mongodb.svg" alt="MongoDB" height="34"><br><img src="./assets/tech/postgresql.svg" alt="PostgreSQL" height="34"> <img src="./assets/tech/sequelize.svg" alt="Sequelize" height="34"> | Data models for orders, stock, users and fees |
-| **Tools** | <img src="./assets/tech/git.svg" alt="Git" height="34"> <img src="./assets/tech/github.svg" alt="GitHub" height="34"><br><img src="./assets/tech/claude.svg" alt="Claude" height="34"> <img src="./assets/tech/cloudinary.svg" alt="Cloudinary" height="34"> | Pull requests, code review, AI-assisted development and media storage |
+| **Frontend** | <img src="./assets/tech/react.svg" alt="React" height="34"> <img src="./assets/tech/nextjs.svg" alt="Next.js" height="34"><br><img src="./assets/tech/typescript.svg" alt="TypeScript" height="34"> <img src="./assets/tech/javascript.svg" alt="JavaScript" height="34"><br><img src="./assets/tech/html.svg" alt="HTML5" height="34"> <img src="./assets/tech/css.svg" alt="CSS3" height="34"> | Reusable components<br>Embeddable widgets<br>Dashboards |
+| **UI and data** | <img src="./assets/tech/tailwind.svg" alt="Tailwind CSS" height="34"> <img src="./assets/tech/shadcn.svg" alt="shadcn/ui" height="34"><br><img src="./assets/tech/tanstack.svg" alt="TanStack Query" height="34"><br><img src="./assets/tech/hookform.svg" alt="React Hook Form" height="34"> | Design systems<br>Design tokens<br>Data caching<br>Form validation |
+| **Backend** | <img src="./assets/tech/nodejs.svg" alt="Node.js" height="34"> <img src="./assets/tech/express.svg" alt="Express" height="34"><br><img src="./assets/tech/zod.svg" alt="Zod" height="34"> <img src="./assets/tech/jwt.svg" alt="JWT" height="34"> | REST APIs<br>Authentication<br>Role-based access<br>Rate limiting |
+| **Databases** | <img src="./assets/tech/mongodb.svg" alt="MongoDB" height="34"> | Schema design<br>Data modeling<br>Atomic updates |
+| **Tools** | <img src="./assets/tech/git.svg" alt="Git" height="34"> <img src="./assets/tech/github.svg" alt="GitHub" height="34"><br><img src="./assets/tech/claude.svg" alt="Claude" height="34"> <img src="./assets/tech/cloudinary.svg" alt="Cloudinary" height="34"> | Pull requests<br>Code review<br>AI-assisted development |
 
 ### Experience
 
